@@ -1,0 +1,70 @@
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editor and IDE files
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Logs and runtime files
+*.log
+logs/
+*.pid
+*.seed
+*.stackdump
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12
+*.pfx
+
+# Dependency directories
+node_modules/
+vendor/
+
+# Python cache and environments
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+
+# Build and generated outputs
+dist/
+build/
+out/
+target/
+coverage/
+*.tmp
+*.temp
+*.bak
+
+# MATLAB generated files
+*.asv
+*.mex*
+slprj/
+*.slxc
+
+# Archives and large generated data
+*.zip
+*.tar
+*.tar.gz
+*.7z
+*.rar
+*.mat
+*.csv
+*.xlsx
+*.xls
+
